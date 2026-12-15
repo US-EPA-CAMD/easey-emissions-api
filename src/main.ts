@@ -1,3 +1,4 @@
+import '@us-epa-camd/easey-common/logger/register';
 import { NestFactory } from '@nestjs/core';
 import { ConfigService } from '@nestjs/config';
 import {
@@ -36,7 +37,7 @@ async function gracefulShutdown(exitCode: number) {
 }
 
 export async function bootstrap() {
-  const app = await NestFactory.create(AppModule);
+  const app = await NestFactory.create(AppModule, { abortOnError: false });
 
   useContainer(app.select(AppModule), { fallbackOnErrors: true });
   await applyMiddleware(AppModule, app, true);
@@ -60,17 +61,12 @@ export async function bootstrap() {
 
 bootstrap();
 
-process.on('unhandledRejection', (reason, promise) => {
-  console.error('unhandledRejection: Unhandled Promise Rejection');
-  console.error('Promise:', promise);
-  console.error('Reason:', reason);
-  console.error('Stack:', reason instanceof Error ? reason.stack : 'N/A');
+process.on('unhandledRejection', (reason) => {
+  console.error('unhandledRejection: Unhandled Promise Rejection', reason);
   gracefulShutdown(1);
 });
 
 process.on('uncaughtException', (error) => {
-  console.error('uncaughtException: Uncaught Exception');
-  console.error('Error:', error);
-  console.error('Stack:', error.stack);
+  console.error('uncaughtException: Uncaught Exception', error);
   gracefulShutdown(1);
 });
