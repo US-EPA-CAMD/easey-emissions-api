@@ -1680,10 +1680,10 @@
   resolved "https://registry.yarnpkg.com/@unrs/resolver-binding-win32-x64-msvc/-/resolver-binding-win32-x64-msvc-1.13.0.tgz#46249f4bb36f4c2e8430baa98feab0c890444a7d"
   integrity sha512-DpLMlAqlrk4zBVK3DiDjwKD0oq7pZNy+8BiIBRuByqb6dm5jsdoLMhIiyh/xR7+WejaW/1Ui+XgbgMNa4+zWJg==
 
-"@us-epa-camd/easey-common@21.6.5":
-  version "21.6.5"
-  resolved "https://npm.pkg.github.com/download/@US-EPA-CAMD/easey-common/21.6.5/97350a8ac90d2ba3dd8d4f61057e6797d9a22a9a#97350a8ac90d2ba3dd8d4f61057e6797d9a22a9a"
-  integrity sha512-mzncdcIz84dJ/OCMtb6VjW5iTHqtKoyRyx9OJeDdVMKyMMEQsgvBBjeMOo0itA2+/bem0OtQNpvzigvDDm45zQ==
+"@us-epa-camd/easey-common@21.6.6":
+  version "21.6.6"
+  resolved "https://npm.pkg.github.com/download/@US-EPA-CAMD/easey-common/21.6.6/7ae2f1ede388b61892b6fa5ca29ee932554d1e1a#7ae2f1ede388b61892b6fa5ca29ee932554d1e1a"
+  integrity sha512-ns9aZyT6WZgqhkk8M5cTMpv0jANPxVjLgDsNimAcuWf7852S8TC7E6sdiZjLxRRrhSL+Qsei4ENaRormRP6igw==
   dependencies:
     "@golevelup/ts-jest" "^3.0.0"
     "@nestjs/axios" "4.0.1"
