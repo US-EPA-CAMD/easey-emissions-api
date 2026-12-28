@@ -981,10 +981,10 @@
     webpack "5.106.2"
     webpack-node-externals "3.0.0"
 
-"@nestjs/common@^11.2.14", "@nestjs/common@^11.2.3":
-  version "11.2.14"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-11.2.14.tgz#f6f579aff96738221acc2c3572c52eceaaf9437f"
-  integrity sha512-bsj9gPWe0nPp4Pdl6wd0BA2WKY29cXQDUCnCyq0x8Rs/9xvlMhwu3wmqkluQxi/0OALmryBx6/zGq723athmPw==
+"@nestjs/common@^11.2.15", "@nestjs/common@^11.2.3":
+  version "11.2.15"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-11.2.15.tgz#e5eac5ad46759db01f304fe1c3af52129d6e4eda"
+  integrity sha512-8drNpzOzd91U8fKGXRfbvqMv8KVzQ+MG+pBQhTzkyWUK3NWewbU0RDsLpBDhff6tLxwmirVqvpkzmyN2D1L9NQ==
   dependencies:
     uid "2.0.2"
     file-type "21.3.4"
@@ -1001,10 +1001,10 @@
     dotenv-expand "12.0.3"
     lodash "4.18.1"
 
-"@nestjs/core@^11.2.14", "@nestjs/core@^11.2.3":
-  version "11.2.14"
-  resolved "https://registry.yarnpkg.com/@nestjs/core/-/core-11.2.14.tgz#7d78159254d17a004e405614a5eba14540ef26c3"
-  integrity sha512-C07x/JnzfRYCKodZQ1s5/UOlZ7Zdxhluha3CC/o/+MLPu/oDTZDIad6t34OjoGOc6Spt5tarDLEmckOtkBQzlw==
+"@nestjs/core@^11.2.15", "@nestjs/core@^11.2.3":
+  version "11.2.15"
+  resolved "https://registry.yarnpkg.com/@nestjs/core/-/core-11.2.15.tgz#fd3e81b2c279b58d0e133efcf9c6284ae389fbd3"
+  integrity sha512-x2CvWSSnYlIlQcQJ9qp9IGYT8SfMBfNOi9vR7BjjO8fOnBQoMRdjgAwSVjvqpi37uBMkpOnFQ8VmigrVuTKVKA==
   dependencies:
     uid "2.0.2"
     fast-safe-stringify "2.1.1"
@@ -1017,10 +1017,10 @@
   resolved "https://registry.yarnpkg.com/@nestjs/mapped-types/-/mapped-types-2.1.1.tgz#9530ac3250ab433ba6ef831e9dd5d483f5fc8144"
   integrity sha512-SCCoMEJ6jdeI5h/N+KCVF1+pmg/hmEkNA5nHTS8Gvww7T/LCl4o1gFLinw2iQ60w7slFkszHcGLKGdazVI4F8A==
 
-"@nestjs/platform-express@^11.2.14":
-  version "11.2.14"
-  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-11.2.14.tgz#454c681ddbcfc418839233b09d2db701d034e4a0"
-  integrity sha512-EtKgBq9qlbVbAM3WFPhiCd56Kk4DTrqx08OozuTkF5N/uVXhTF4bMyBlwbAkSbftkGq+B3bJ/slDXmzZljU8lw==
+"@nestjs/platform-express@^11.2.15":
+  version "11.2.15"
+  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-11.2.15.tgz#6b688c6faa04ad361b3a57f7540455dd95ad7137"
+  integrity sha512-iTna3wbgwYYHEdd37o4t4wUk4Cr/KaUAyXpBK3hCZvMCSTWBajJJRY2oe6v0CDD0ZA1nkQq+DHq9XD4ydmXqGQ==
   dependencies:
     cors "2.8.6"
     express "5.2.1"
@@ -1059,10 +1059,10 @@
     boxen "5.1.2"
     check-disk-space "3.4.0"
 
-"@nestjs/testing@^11.2.14":
-  version "11.2.14"
-  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-11.2.14.tgz#febd64fab5ee1f2af5a389ced00771088cb83ea8"
-  integrity sha512-NJ3YWO/47WmbUV0LkWxZGslAUzQ4/UpjiJWAdAZowYUuMJXUyuYfaftRL1UW/Yu6AKPY3o90dnPfclKVxNFeMw==
+"@nestjs/testing@^11.2.15":
+  version "11.2.15"
+  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-11.2.15.tgz#579f413e7b472794e78a745c04a814ead6879706"
+  integrity sha512-bCw6kca2cpttKjhDykBAF6k1SsfzgaRWZuccuMYtKsEE8df+64qegRgE6n5M4YMi8zBZ2Lg5oiDcZ/rXgOulqQ==
   dependencies:
     tslib "2.8.1"
 
